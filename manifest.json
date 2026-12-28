@@ -3,7 +3,7 @@
   "versions": {
     "26.4": {
       "file": "nullcilenthud26.4-1.0.0.jar",
-      "url": "https://github.com/kryto1-chel/null-client/releases/download/auto-mod/nullcilenthud26.4-1.0.0.jar"
+      "url": "https://raw.githubusercontent.com/kryto1-chel/null-client/main/nullcilenthud26.4-1.0.0.jar"
     }
   }
 }
